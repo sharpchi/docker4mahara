@@ -1,4 +1,4 @@
-# docker4moodle
+# docker4mahara
 
 **Please note: This isn't intended for production code and is unsupported.**
 
